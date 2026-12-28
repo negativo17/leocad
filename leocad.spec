@@ -4,7 +4,7 @@
 %global tag %{version}
 
 Name:       leocad
-Version:    26.09%{!?tag:^%{date}git%{shortcommit0}}
+Version:    26.12%{!?tag:^%{date}git%{shortcommit0}}
 Release:    1%{?dist}
 Summary:    Visual brick construction tool for kids
 License:    GPLV2+
@@ -51,7 +51,7 @@ companies which does not sponsor, authorize or endorse this software.
 rm -fr %{buildroot}%{_docdir}/%{name}
 
 %check
-appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/%{name}.appdata.xml
+appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/org.leocad.LeoCAD.appdata.xml
 desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}.desktop
 
 %files
@@ -62,10 +62,13 @@ desktop-file-validate %{buildroot}/%{_datadir}/applications/%{name}.desktop
 %{_datadir}/icons/hicolor/*/apps/%{name}.*
 %{_datadir}/icons/hicolor/*/mimetypes/application-vnd.%{name}.*
 %{_datadir}/mime/packages/%{name}.xml
-%{_datadir}/metainfo/%{name}.appdata.xml
+%{_datadir}/metainfo/org.leocad.LeoCAD.appdata.xml
 %{_mandir}/man1/%{name}.*
 
 %changelog
+* Mon Dec 28 2026 Simone Caronni <negativo17@gmail.com> - 26.12-1
+- Update to 26.12.
+
 * Wed Sep 30 2026 Simone Caronni <negativo17@gmail.com> - 26.09-1
 - Update to 26.09.
 
